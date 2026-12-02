@@ -61,9 +61,19 @@ principle: "Secure by design,
 <td align="center" width="33%">💳<br/><b>Fintech</b><br/><sub>Payment integrations, remote-agent banking, credit report automation</sub></td>
 </tr>
 <tr>
-<td align="center">🛰️<br/><b>Network / ISP</b><br/><sub>Network management & ISP platforms with compliance workflows</sub></td>
-<td align="center">🗣️<br/><b>AI</b><br/><sub>Bangla Text-to-Speech, AI-powered LMS + HRIS</sub></td>
-<td align="center">🛒<br/><b>Commerce</b><br/><sub>B2B marketplace, multi-vertical SaaS POS</sub></td>
+<td align="center" width="33%">🧠<br/><b>Smart Sale AI</b><br/><sub>AI-driven sales system for smarter selling and insights</sub></td>
+<td align="center" width="33%">🗣️<br/><b>Bangla Speech AI</b><br/><sub>Bangla Text-to-Speech & speech-to-text services</sub></td>
+<td align="center" width="33%">👥<br/><b>HRIS & LMS</b><br/><sub>HR information system with AI-powered learning management</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%">🏫<br/><b>School Management</b><br/><sub>End-to-end school administration and academic management</sub></td>
+<td align="center" width="33%">🏭<br/><b>Garments ERP</b><br/><sub>ERP solutions for garments manufacturing operations</sub></td>
+<td align="center" width="33%">🎬<br/><b>OTT Platform</b><br/><sub>Video streaming platform with subscriptions and content management</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%">🛰️<br/><b>Network / ISP</b><br/><sub>Network management & ISP platforms with compliance workflows</sub></td>
+<td align="center" width="33%">🛒<br/><b>B2B Marketplace</b><br/><sub>Multi-vendor marketplace for enterprise trade</sub></td>
+<td align="center" width="33%">🧾<br/><b>SaaS POS</b><br/><sub>Multi-vertical point-of-sale for retail and service businesses</sub></td>
 </tr>
 </table>
 
@@ -73,12 +83,6 @@ principle: "Secure by design,
   <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,ts,js,python,rust&perline=7" /><br/>
   <img src="https://skillicons.dev/icons?i=react,html,css,sass,bootstrap,tailwind&perline=6" /><br/>
   <img src="https://skillicons.dev/icons?i=mysql,redis,docker,linux,nginx,git,github&perline=7" />
-</p>
-
-### 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mueed-sarzil&theme=transparent&hide_border=true&ring=2C9BD6&fire=2C9BD6&currStreakLabel=2C9BD6" />
 </p>
 
 ### 🤝 Let's Collaborate
