@@ -57,7 +57,7 @@ principle: "Secure by design,
 <table>
 <tr>
 <td align="center" width="33%">🎯<br/><b>Loyalty & Campaigns</b><br/><sub>Campaign and loyalty platforms for large enterprise brands</sub></td>
-<td align="center" width="33%">📞<br/><b>Voice & Messaging</b><br/><sub>IVR, voice broadcast, bulk & subscription SMS</sub></td>
+<td align="center" width="33%">📞<br/><b>Ecoreach · Voice & Messaging</b><br/><sub>IVR calls, AI-powered dynamic voice calls, bulk voice broadcast & SMS</sub></td>
 <td align="center" width="33%">💳<br/><b>Fintech</b><br/><sub>Payment integrations, remote-agent banking, credit report automation</sub></td>
 </tr>
 <tr>
@@ -71,7 +71,7 @@ principle: "Secure by design,
 <td align="center" width="33%">🎬<br/><b>OTT Platform</b><br/><sub>Video streaming platform with subscriptions and content management</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%">🛰️<br/><b>Network / ISP</b><br/><sub>Network management & ISP platforms with compliance workflows</sub></td>
+<td align="center" width="33%">🛰️<br/><b>Starlink ISP</b><br/><sub>ISP platform with data package management, network management & compliance</sub></td>
 <td align="center" width="33%">🛒<br/><b>B2B Marketplace</b><br/><sub>Multi-vendor marketplace for enterprise trade</sub></td>
 <td align="center" width="33%">🧾<br/><b>SaaS POS</b><br/><sub>Multi-vertical point-of-sale for retail and service businesses</sub></td>
 </tr>
