@@ -1,66 +1,90 @@
-<h1 align="center">Hi, I'm Mueed Hasan Sarzil 👋</h1>
-<h3 align="center">Senior Software Specialist · Full-Stack Engineer · Fintech & Telecom Platforms</h3>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Mueed%20Hasan%20Sarzil&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Software%20Specialist%20%E2%80%A2%20SSL%20Wireless&descAlignY=56&descSize=18&animation=fadeIn" width="100%" />
+</p>
 
 <p align="center">
-  <a href="https://sarzil.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/mueedhasansarzil"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Dhaka,_Bangladesh-2E7D32?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <a href="https://github.com/mueed-sarzil">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=2C9BD6&center=true&vCenter=true&width=640&lines=Full-Stack+Engineer+%7C+Laravel+%E2%80%A2+React+%E2%80%A2+Node;Building+Fintech+%26+Telecom+Platforms;Payments+%E2%80%A2+IVR+%E2%80%A2+SMS+%E2%80%A2+Loyalty+Systems;Exploring+Bangla+Speech+AI+%26+Local+LLMs" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://sarzil.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-sarzil.netlify.app-0f2027?style=for-the-badge&logo=netlify&logoColor=00C7B7" /></a>
+  <a href="https://www.linkedin.com/in/mueedhasansarzil"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=mueed-sarzil&label=Profile%20Views&color=2c5364&style=for-the-badge" />
 </p>
 
 ---
 
-### 🧑‍💻 About Me
+<table>
+<tr>
+<td width="58%" valign="top">
 
-- 💼 **Senior Software Specialist (Associate Manager)** on the Enterprise Development team at **SSL Wireless** — a PCI-DSS certified payment gateway and telecom solutions provider in Bangladesh
-- 🛠️ ~8 years building enterprise software end to end: requirements & SRS/BRD → architecture → development → compliance → client delivery
-- 📡 Deep in **telecom & fintech** systems — SMPP/SMSC, IVR & voice platforms, MFS integrations (bKash, Nagad), payment gateway integrations
-- 🤖 Currently exploring **Bangla speech AI** (TTS / STT) and **self-hosted LLM** tooling for Laravel apps
-- 🎓 B.Sc. in Computer Science & Software Engineering — AIUB
+### 👨‍💻 About Me
 
-### 🚀 What I've Built
+I design and ship **enterprise platforms end to end** — from SRS/BRD and architecture through development, compliance and client delivery.
 
-| Domain | Highlights |
-|---|---|
-| **Loyalty & Campaigns** | Campaign & loyalty management platforms for large enterprise brands |
-| **Telecom** | IVR, voice broadcast & bulk SMS platforms; subscription-based SMS services |
-| **Fintech** | Payment gateway integrations, remote-agent banking solutions, credit report automation |
-| **Network / ISP** | Network management & ISP platforms with technical compliance workflows |
-| **AI** | Bangla Text-to-Speech, AI-powered LMS integrated with HRIS |
-| **Commerce** | B2B marketplace, multi-vertical SaaS POS |
+- 🏢 **Senior Software Specialist (Associate Manager)** · Enterprise Development @ **SSL Wireless**
+- 💳 Fintech: payment gateway & MFS integrations (bKash, Nagad), PCI-DSS minded
+- 📡 Telecom: SMPP/SMSC, IVR, voice broadcast, subscription SMS
+- 🤖 Exploring: Bangla TTS/STT and self-hosted LLMs for Laravel
+- 🎓 B.Sc. CSSE — AIUB · ⏳ ~8 years in the industry
+
+</td>
+<td width="42%" valign="top">
+
+### ⚡ Quick Facts
+
+```yaml
+name: Mueed Hasan Sarzil
+role: Senior Software Specialist
+based_in: Dhaka, Bangladesh 🇧🇩
+focus:
+  - Fintech & Payments
+  - Telecom (IVR / SMS)
+  - Enterprise SaaS
+principle: "Secure by design,
+            simple by default."
+```
+
+</td>
+</tr>
+</table>
+
+### 🚀 Things I've Built
+
+<table>
+<tr>
+<td align="center" width="33%">🎯<br/><b>Loyalty & Campaigns</b><br/><sub>Campaign and loyalty platforms for large enterprise brands</sub></td>
+<td align="center" width="33%">📞<br/><b>Voice & Messaging</b><br/><sub>IVR, voice broadcast, bulk & subscription SMS</sub></td>
+<td align="center" width="33%">💳<br/><b>Fintech</b><br/><sub>Payment integrations, remote-agent banking, credit report automation</sub></td>
+</tr>
+<tr>
+<td align="center">🛰️<br/><b>Network / ISP</b><br/><sub>Network management & ISP platforms with compliance workflows</sub></td>
+<td align="center">🗣️<br/><b>AI</b><br/><sub>Bangla Text-to-Speech, AI-powered LMS + HRIS</sub></td>
+<td align="center">🛒<br/><b>Commerce</b><br/><sub>B2B marketplace, multi-vertical SaaS POS</sub></td>
+</tr>
+</table>
 
 ### 🧰 Tech Stack
 
-**Backend**
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/AdonisJS-5A45FF?style=flat-square&logo=adonisjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,ts,js,python,rust&perline=7" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,html,css,sass,bootstrap,tailwind&perline=6" /><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,docker,linux,nginx,git,github&perline=7" />
 </p>
 
-**Frontend**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+### 📈 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mueed-sarzil&theme=transparent&hide_border=true&ring=2C9BD6&fire=2C9BD6&currStreakLabel=2C9BD6" />
 </p>
 
-**Data & DevOps**
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Asterisk-F68F1E?style=flat-square&logo=asterisk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+### 🤝 Let's Collaborate
+
+Open to collaborating on **Laravel, fintech and telecom** projects, **Bangla language AI**, and open-source admin tooling.
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
 </p>
-
-### 🤝 Open To
-
-Collaborating on **Laravel / fintech / telecom** projects, Bangla language AI, and open-source admin tooling.
-
-<p align="center"><i>“Secure by design, simple by default.”</i></p>
