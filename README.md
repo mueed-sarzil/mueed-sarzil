@@ -59,13 +59,6 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mueed-sarzil&show_icons=true&hide_border=true&count_private=true&theme=default" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mueed-sarzil&layout=compact&hide_border=true&theme=default" />
-</p>
-
 ### 🤝 Open To
 
 Collaborating on **Laravel / fintech / telecom** projects, Bangla language AI, and open-source admin tooling.
