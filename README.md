@@ -39,6 +39,7 @@ I design and ship **enterprise platforms end to end** — from SRS/BRD and archi
 ```yaml
 name: Mueed Hasan Sarzil
 role: Senior Software Specialist
+email:sarzil31@gmail.com
 based_in: Dhaka, Bangladesh 🇧🇩
 focus:
   - Fintech & Payments
